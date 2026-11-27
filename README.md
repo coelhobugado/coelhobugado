@@ -1,219 +1,131 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077B5,100:00FFB3&height=180&section=header&text=Gabriel%20Fonseca&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Desenvolvedor%20Full%20Stack%20|%20Entusiasta%20de%20IA&descAlignY=60" width="100%" />
-  
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077B5,100:00FFB3&height=180&section=header&text=Gabriel%20Fonseca&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Bots%2C%20automa%C3%A7%C3%A3o%20e%20ferramentas%20para%20o%20dia%20a%20dia&descAlignY=60" width="100%" />
+
   <p>
-    <img src="https://komarev.com/ghpvc/?username=coelhobugado&label=Visitas%20ao%20Perfil&color=00FFB3&style=flat-square" alt="Contador de Visitas" />
+    <img src="https://komarev.com/ghpvc/?username=coelhobugado&label=Visitas%20ao%20Perfil&color=00FFB3&style=flat-square" alt="Visitas ao perfil" />
     <a href="https://github.com/coelhobugado?tab=followers">
       <img src="https://img.shields.io/github/followers/coelhobugado?style=flat-square&color=0077B5" alt="Seguidores" />
     </a>
   </p>
 </div>
 
-## Sobre Mim
+## Sobre mim
 
 ```python
 class GabrielFonseca:
     def __init__(self):
-        self.formação = "Informática e Manutenção de Computadores - SENAI"
-        self.foco_atual = ["Deep Learning", "Web Development", "Automação"]
-        self.paixões = ["Resolver problemas complexos", "Criar experiências intuitivas", "Otimizar processos"]
-        
-    def filosofia_de_código(self):
+        self.estudou = "Informática e Manutenção de Computadores - SENAI"
+        self.faz = ["Bots para WhatsApp", "Automação", "Ferramentas para o dia a dia"]
+        self.stack = ["TypeScript", "Node.js", "Python", "FFmpeg"]
+
+    def filosofia_de_codigo(self):
         return "Simplicidade é pré-requisito para confiabilidade."
 ```
 
-<img align="right" width="380" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+Gosto de transformar ideias do dia a dia em ferramentas que funcionam: bots de WhatsApp, automações e utilitários que resolvem um problema de verdade. Meu projeto mais recente, o **bot de figurinhas com som**, cria figurinhas animadas que tocam o áudio a partir de qualquer vídeo ou link, e passou de mil visitantes nos primeiros dias.
 
-Sou um desenvolvedor que equilibra pensamento analítico com criatividade. Minha abordagem para desenvolvimento de software combina eficiência técnica com design centrado no usuário. Acredito que o melhor código não é apenas funcional, mas também elegante e sustentável.
-
-### 🔍 Foco Atual
-
-- Explorando as possibilidades do **Deep Learning** para resolver problemas práticos
-- Construindo aplicações web responsivas e intuitivas
-- Desenvolvendo ferramentas de automação para otimizar fluxos de trabalho
-
-## 🛠️ Stack Tecnológico
-
-<div align="center">
+## 🚀 Projetos em destaque
 
 <table>
   <tr>
-    <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/python-icon.svg" width="48" height="48" alt="Python" />
-      <br>Python
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/coelhobugado/whatsapp-figurinhas-com-som">🔊 Figurinhas com som</a></h3>
+      <p>Bot de WhatsApp que transforma vídeos e links do YouTube, TikTok e Instagram em figurinhas animadas <b>com som</b>, no trecho exato que você escolher.</p>
+      <p>
+        <img src="https://img.shields.io/github/stars/coelhobugado/whatsapp-figurinhas-com-som?style=flat-square&color=f5b301" alt="Estrelas" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
+      </p>
     </td>
-    <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/js-icon.svg" width="48" height="48" alt="JavaScript" />
-      <br>JavaScript
-    </td>
-    <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/cpp-icon.svg" width="48" height="48" alt="C++" />
-      <br>C++
-    </td>
-    <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/react-icon.svg" width="48" height="48" alt="React" />
-      <br>React
-    </td>
-    <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/github-icon.svg" width="48" height="48" alt="GitHub" />
-      <br>GitHub
-    </td>
-    <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/docker-icon.svg" width="48" height="48" alt="Docker" />
-      <br>Docker
-    </td>
-  </tr>
-</table>
-
-</div>
-
-## 🚀 Projetos Destacados
-
-<div align="center">
-<table>
-  <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/coelhobugado/tinder_deblur">Tinder Deblur</a></h3>
-      <p>🔍 Veja likes do Tinder GRÁTIS sem Gold! Ferramenta que revela perfis borrados.</p>
-      <p><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/> <img src="https://img.shields.io/badge/Web-000000?style=flat-square&logo=googlechrome&logoColor=white"/></p>
-    </td>
-    <td width="50%">
-      <h3><a href="https://github.com/coelhobugado/GF_Otimizador_Midia">GF Otimizador de Mídia</a></h3>
-      <p>🖼️ Script Python que otimiza fotos e vídeos do Google Fotos, reduzindo o tamanho mantendo a qualidade.</p>
-      <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Automation-00C7B7?style=flat-square&logo=autoprefixer&logoColor=white"/></p>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/coelhobugado/Pedido-de-Namoro">💌 Pedido de Namoro</a></h3>
+      <p>Um pedido de namoro interativo em HTML e JavaScript, para personalizar e enviar para quem você gosta.</p>
+      <p>
+        <img src="https://img.shields.io/github/stars/coelhobugado/Pedido-de-Namoro?style=flat-square&color=f5b301" alt="Estrelas" />
+        <img src="https://img.shields.io/github/forks/coelhobugado/Pedido-de-Namoro?style=flat-square&color=0077B5" alt="Forks" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+      </p>
     </td>
   </tr>
   <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/coelhobugado/Radio-Web-App">Radio Web App</a></h3>
-      <p>🎵 Aplicativo web responsivo para buscar, filtrar e ouvir estações de rádio online.</p>
-      <p><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/></p>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/coelhobugado/ZapDesk">💬 ZapDesk</a></h3>
+      <p>Cliente desktop alternativo para WhatsApp Web no Windows: leve, com bandeja do sistema, notificações, corretor ortográfico e atualizações automáticas.</p>
+      <p>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows" />
+      </p>
     </td>
-    <td width="50%">
-      <h3><a href="https://github.com/coelhobugado/Pc-info">PC Info</a></h3>
-      <p>💻 Ferramenta de linha de comando que fornece informações detalhadas sobre o sistema.</p>
-      <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/CLI-000000?style=flat-square&logo=windowsterminal&logoColor=white"/></p>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/coelhobugado/bot-gemini">🤖 Bot Gemini</a></h3>
+      <p>Bot de WhatsApp com a API do Gemini: responde comandos de texto e processa imagens.</p>
+      <p>
+        <img src="https://img.shields.io/github/stars/coelhobugado/bot-gemini?style=flat-square&color=f5b301" alt="Estrelas" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/coelhobugado/instagram-painter-studio">🎨 Instagram Painter Studio</a></h3>
+      <p>Transforma imagens e textos em traços e os desenha no canvas do Instagram Direct, via ADB.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/Android%20ADB-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android ADB" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/coelhobugado/antigravity-browser-bridge">🌉 Antigravity Browser Bridge</a></h3>
+      <p>Ponte nativa entre o Chrome e agentes de IA (MCP), feita em Rust. Em beta.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+        <img src="https://img.shields.io/badge/MCP-6E56CF?style=flat-square" alt="MCP" />
+      </p>
     </td>
   </tr>
 </table>
-</div>
-
-## 📂 Todos os Projetos
 
 <details>
-<summary>🎯 <b>Clique para expandir</b></summary>
+<summary>📂 <b>Outros projetos</b></summary>
+<br>
 
-<table>
-  <tr>
-    <td>
-      <a href="https://github.com/coelhobugado/tinder_deblur">
-        <img src="https://img.shields.io/badge/-%20tinder_deblur-0077B5?style=for-the-badge&logo=github&logoColor=white"/>
-      </a>
-      <p>🇺🇸 See Tinder likes FREE without Gold! 🇧🇷 Veja likes do Tinder GRÁTIS sem Gold!</p>
-      <p><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/></p>
-    </td>
-    <td>
-      <a href="https://github.com/coelhobugado/coelhobugado.github.io">
-        <img src="https://img.shields.io/badge/-%20coelhobugado.github.io-0077B5?style=for-the-badge&logo=github&logoColor=white"/>
-      </a>
-      <p>Página de maquiagem</p>
-      <p><img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white"/></p>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/coelhobugado/Radio-Web-App">
-        <img src="https://img.shields.io/badge/-%20Radio_Web_App-0077B5?style=for-the-badge&logo=github&logoColor=white"/>
-      </a>
-      <p>Um aplicativo web responsivo para ouvir rádios online</p>
-      <p><img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white"/></p>
-    </td>
-    <td>
-      <a href="https://github.com/coelhobugado/GF_Otimizador_Midia">
-        <img src="https://img.shields.io/badge/-%20GF_Otimizador_Midia-0077B5?style=for-the-badge&logo=github&logoColor=white"/>
-      </a>
-      <p>Script Python que otimiza fotos e vídeos do Google Fotos</p>
-      <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/></p>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/coelhobugado/ascii-create">
-        <img src="https://img.shields.io/badge/-%20ascii_create-0077B5?style=for-the-badge&logo=github&logoColor=white"/>
-      </a>
-      <p>Conversor de imagem e GIF para ASCII</p>
-      <p><img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white"/></p>
-    </td>
-    <td>
-      <a href="https://github.com/coelhobugado/desligar-pc">
-        <img src="https://img.shields.io/badge/-%20desligar_pc-0077B5?style=for-the-badge&logo=github&logoColor=white"/>
-      </a>
-      <p>Script para desligar o computador em horário específico</p>
-      <p><img src="https://img.shields.io/badge/Batchfile-4D4D4D?style=flat-square&logo=windows&logoColor=white"/></p>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/coelhobugado/Pc-info">
-        <img src="https://img.shields.io/badge/-%20Pc_info-0077B5?style=for-the-badge&logo=github&logoColor=white"/>
-      </a>
-      <p>Ferramenta CLI que fornece informações detalhadas sobre o sistema</p>
-      <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/MIT-000000?style=flat-square&logo=opensourceinitiative&logoColor=white"/></p>
-    </td>
-    <td>
-      <a href="https://github.com/coelhobugado/info-navegador-sistema">
-        <img src="https://img.shields.io/badge/-%20info_navegador_sistema-0077B5?style=for-the-badge&logo=github&logoColor=white"/>
-      </a>
-      <p>Página para detectar informações que sites podem obter sobre seu sistema</p>
-      <p><img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white"/></p>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/coelhobugado/bitcoin-puzzle-solver">
-        <img src="https://img.shields.io/badge/-%20bitcoin_puzzle_solver-0077B5?style=for-the-badge&logo=github&logoColor=white"/>
-      </a>
-      <p>Programa em Go para resolver o puzzle número 66 do Bitcoin</p>
-      <p><img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white"/></p>
-    </td>
-    <td>
-      <a href="https://github.com/coelhobugado/Network_Troubleshooter">
-        <img src="https://img.shields.io/badge/-%20Network_Troubleshooter-0077B5?style=for-the-badge&logo=github&logoColor=white"/>
-      </a>
-      <p>Script para solucionar problemas de rede no Windows e sistemas Debian</p>
-      <p><img src="https://img.shields.io/badge/Batchfile-4D4D4D?style=flat-square&logo=windows&logoColor=white"/></p>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/coelhobugado/Pedido-de-Namoro">
-        <img src="https://img.shields.io/badge/-%20Pedido_de_Namoro-0077B5?style=for-the-badge&logo=github&logoColor=white"/>
-      </a>
-      <p>Projeto pessoal criativo</p>
-    </td>
-    <td></td>
-  </tr>
-</table>
+| Projeto | O que é |
+|---|---|
+| [GF Otimizador de Mídia](https://github.com/coelhobugado/GF_Otimizador_Midia) | Script Python que reduz o tamanho de fotos e vídeos do Google Fotos mantendo a qualidade |
+| [Text to Handwriting](https://github.com/coelhobugado/text-to-handwriting) | Transforma texto digitado em "escrita à mão" |
+| [QR Studio Pro](https://github.com/coelhobugado/qr-studio-pro-2025) | Gerador de QR Code com design caprichado e Firebase |
+| [PC Info](https://github.com/coelhobugado/Pc-info) | Ferramenta de linha de comando com informações detalhadas do sistema |
+| [Network Troubleshooter](https://github.com/coelhobugado/Network_Troubleshooter) | Script para resolver problemas de rede no Windows e no Debian |
+| [Info do Navegador](https://github.com/coelhobugado/info-navegador-sistema) | Página que mostra o que um site consegue saber sobre o seu sistema |
+| [ASCII Create](https://github.com/coelhobugado/ascii-create) | Conversor de imagem e GIF para arte ASCII |
+| [Desligar PC](https://github.com/coelhobugado/desligar-pc) | Script para desligar o computador num horário escolhido |
+| [Rádio online](https://github.com/coelhobugado/radioapp) | App web para ouvir rádios online |
+
 </details>
 
-## 📊 Estatísticas GitHub
+## 🛠️ Ferramentas que uso
+
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
+
+## 📊 Estatísticas
 
 <div align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=coelhobugado&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_radius=15&hide_border=true"/>
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=coelhobugado&layout=compact&langs_count=7&theme=tokyonight&border_radius=15&hide_border=true"/>
+  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=coelhobugado&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_radius=15&hide_border=true" alt="Estatísticas do GitHub" />
+  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=coelhobugado&layout=compact&langs_count=7&theme=tokyonight&border_radius=15&hide_border=true" alt="Linguagens mais usadas" />
 </div>
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=coelhobugado&theme=tokyonight&row=1&column=6&margin-w=15&margin-h=15&no-bg=true&no-frame=true" alt="Troféus do GitHub" />
-</div>
-
-## 💡 Filosofia de Desenvolvimento
-
-> "Não basta que o código funcione; é preciso que ele seja claro, manutenível e elegante."
-
-Desenvolvo software com a convicção de que a qualidade do código reflete o respeito tanto pelos usuários quanto pelos desenvolvedores que darão manutenção no futuro. Busco o equilíbrio perfeito entre inovação técnica e experiência do usuário, sempre considerando que por trás de cada linha de código existe uma pessoa real com necessidades específicas.
-
-## 📫 Vamos Conectar?
+## 📫 Contato
 
 <div align="center">
   <a href="https://linkedin.com/in/gabriel-fonseca-35a511241/">
@@ -226,8 +138,4 @@ Desenvolvo software com a convicção de que a qualidade do código reflete o re
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FFB3,100:0077B5&height=120&section=footer" width="100%" />
-</div>
-
-<div align="center">
-  <sub>Desenvolvido com 💻 e ☕ por Gabriel Fonseca | 2024</sub>
 </div>
