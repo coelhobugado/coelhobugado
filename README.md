@@ -6,6 +6,9 @@
     <a href="https://github.com/coelhobugado?tab=followers">
       <img src="https://img.shields.io/github/followers/coelhobugado?style=flat-square&color=0077B5" alt="Seguidores" />
     </a>
+    <a href="https://www.linkedin.com/in/gabriel-fonseca-bots/">
+      <img src="https://img.shields.io/badge/LinkedIn-Gabriel%20Fonseca-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
   </p>
 </div>
 
@@ -128,7 +131,7 @@ Gosto de transformar ideias do dia a dia em ferramentas que funcionam: bots de W
 ## 📫 Contato
 
 <div align="center">
-  <a href="https://linkedin.com/in/gabriel-fonseca-35a511241/">
+  <a href="https://www.linkedin.com/in/gabriel-fonseca-bots/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/coelhobugado">
