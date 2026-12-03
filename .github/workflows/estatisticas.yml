@@ -1,0 +1,41 @@
+name: Estatísticas do perfil
+
+# Gera os quadros de estatísticas do README a partir da API do GitHub (sem serviço de terceiros)
+# uma vez por dia, e quando o gerador muda. Também dá para rodar à mão na aba Actions.
+on:
+  schedule:
+    - cron: '17 9 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/scripts/estatisticas.mjs'
+      - '.github/workflows/estatisticas.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: estatisticas
+  cancel-in-progress: true
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Gerar os quadros
+        run: node .github/scripts/estatisticas.mjs "${{ github.repository_owner }}"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Salvar se mudou
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add estatisticas
+          if git diff --cached --quiet; then echo "Nada mudou."; exit 0; fi
+          git commit -m "Atualiza as estatísticas do perfil"
+          git push

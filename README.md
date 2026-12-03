@@ -124,8 +124,8 @@ Gosto de transformar ideias do dia a dia em ferramentas que funcionam: bots de W
 ## 📊 Estatísticas
 
 <div align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=coelhobugado&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_radius=15&hide_border=true" alt="Estatísticas do GitHub" />
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=coelhobugado&layout=compact&langs_count=7&theme=tokyonight&border_radius=15&hide_border=true" alt="Linguagens mais usadas" />
+  <img height="180" src="estatisticas/resumo.svg" alt="Estatísticas do GitHub" />
+  <img height="180" src="estatisticas/linguagens.svg" alt="Linguagens mais usadas" />
 </div>
 
 ## 📫 Contato
