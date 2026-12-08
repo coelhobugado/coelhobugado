@@ -2,18 +2,18 @@
   <rect x="0.5" y="0.5" width="339" height="209" rx="15" fill="#1a1b27"/>
   <text x="25" y="38" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#70a5fd">Linguagens mais usadas</text>
   <clipPath id="barra"><rect x="0" y="0" width="290" height="8" rx="4"/></clipPath>
-  <g transform="translate(25 62)"><g clip-path="url(#barra)"><rect x="0.00" y="0" width="67.93" height="8" fill="#3572A5"/><rect x="67.93" y="0" width="54.60" height="8" fill="#3178c6"/><rect x="122.52" y="0" width="51.23" height="8" fill="#f1e05a"/><rect x="173.75" y="0" width="42.90" height="8" fill="#dea584"/><rect x="216.65" y="0" width="27.72" height="8" fill="#e34c26"/><rect x="244.37" y="0" width="25.20" height="8" fill="#663399"/><rect x="269.57" y="0" width="20.43" height="8" fill="#00ADD8"/></g></g>
+  <g transform="translate(25 62)"><g clip-path="url(#barra)"><rect x="0.00" y="0" width="67.85" height="8" fill="#3572A5"/><rect x="67.85" y="0" width="54.86" height="8" fill="#3178c6"/><rect x="122.71" y="0" width="51.17" height="8" fill="#f1e05a"/><rect x="173.88" y="0" width="42.85" height="8" fill="#dea584"/><rect x="216.73" y="0" width="27.69" height="8" fill="#e34c26"/><rect x="244.42" y="0" width="25.17" height="8" fill="#663399"/><rect x="269.59" y="0" width="20.41" height="8" fill="#00ADD8"/></g></g>
   <g transform="translate(25 100)">
     <circle cx="5" cy="-4" r="5" fill="#3572A5"/>
     <text x="16" y="0" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#c0caf5">Python <tspan fill="#a9b1d6">23,4%</tspan></text>
   </g>
   <g transform="translate(175 100)">
     <circle cx="5" cy="-4" r="5" fill="#3178c6"/>
-    <text x="16" y="0" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#c0caf5">TypeScript <tspan fill="#a9b1d6">18,8%</tspan></text>
+    <text x="16" y="0" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#c0caf5">TypeScript <tspan fill="#a9b1d6">18,9%</tspan></text>
   </g>
   <g transform="translate(25 126)">
     <circle cx="5" cy="-4" r="5" fill="#f1e05a"/>
-    <text x="16" y="0" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#c0caf5">JavaScript <tspan fill="#a9b1d6">17,7%</tspan></text>
+    <text x="16" y="0" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#c0caf5">JavaScript <tspan fill="#a9b1d6">17,6%</tspan></text>
   </g>
   <g transform="translate(175 126)">
     <circle cx="5" cy="-4" r="5" fill="#dea584"/>
@@ -21,7 +21,7 @@
   </g>
   <g transform="translate(25 152)">
     <circle cx="5" cy="-4" r="5" fill="#e34c26"/>
-    <text x="16" y="0" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#c0caf5">HTML <tspan fill="#a9b1d6">9,6%</tspan></text>
+    <text x="16" y="0" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#c0caf5">HTML <tspan fill="#a9b1d6">9,5%</tspan></text>
   </g>
   <g transform="translate(175 152)">
     <circle cx="5" cy="-4" r="5" fill="#663399"/>
