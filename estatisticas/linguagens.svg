@@ -2,33 +2,33 @@
   <rect x="0.5" y="0.5" width="339" height="209" rx="15" fill="#1a1b27"/>
   <text x="25" y="38" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#70a5fd">Linguagens mais usadas</text>
   <clipPath id="barra"><rect x="0" y="0" width="290" height="8" rx="4"/></clipPath>
-  <g transform="translate(25 62)"><g clip-path="url(#barra)"><rect x="0.00" y="0" width="67.41" height="8" fill="#3572A5"/><rect x="67.41" y="0" width="56.33" height="8" fill="#3178c6"/><rect x="123.74" y="0" width="50.90" height="8" fill="#f1e05a"/><rect x="174.64" y="0" width="42.57" height="8" fill="#dea584"/><rect x="217.21" y="0" width="27.51" height="8" fill="#e34c26"/><rect x="244.72" y="0" width="25.00" height="8" fill="#663399"/><rect x="269.72" y="0" width="20.28" height="8" fill="#00ADD8"/></g></g>
+  <g transform="translate(25 62)"><g clip-path="url(#barra)"><rect x="0.00" y="0" width="64.89" height="8" fill="#3572A5"/><rect x="64.89" y="0" width="55.28" height="8" fill="#3178c6"/><rect x="120.17" y="0" width="49.04" height="8" fill="#f1e05a"/><rect x="169.21" y="0" width="40.98" height="8" fill="#dea584"/><rect x="210.19" y="0" width="33.63" height="8" fill="#e34c26"/><rect x="243.82" y="0" width="26.66" height="8" fill="#663399"/><rect x="270.48" y="0" width="19.52" height="8" fill="#00ADD8"/></g></g>
   <g transform="translate(25 100)">
     <circle cx="5" cy="-4" r="5" fill="#3572A5"/>
-    <text x="16" y="0" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#c0caf5">Python <tspan fill="#a9b1d6">23,2%</tspan></text>
+    <text x="16" y="0" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#c0caf5">Python <tspan fill="#a9b1d6">22,4%</tspan></text>
   </g>
   <g transform="translate(175 100)">
     <circle cx="5" cy="-4" r="5" fill="#3178c6"/>
-    <text x="16" y="0" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#c0caf5">TypeScript <tspan fill="#a9b1d6">19,4%</tspan></text>
+    <text x="16" y="0" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#c0caf5">TypeScript <tspan fill="#a9b1d6">19,1%</tspan></text>
   </g>
   <g transform="translate(25 126)">
     <circle cx="5" cy="-4" r="5" fill="#f1e05a"/>
-    <text x="16" y="0" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#c0caf5">JavaScript <tspan fill="#a9b1d6">17,6%</tspan></text>
+    <text x="16" y="0" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#c0caf5">JavaScript <tspan fill="#a9b1d6">16,9%</tspan></text>
   </g>
   <g transform="translate(175 126)">
     <circle cx="5" cy="-4" r="5" fill="#dea584"/>
-    <text x="16" y="0" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#c0caf5">Rust <tspan fill="#a9b1d6">14,7%</tspan></text>
+    <text x="16" y="0" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#c0caf5">Rust <tspan fill="#a9b1d6">14,1%</tspan></text>
   </g>
   <g transform="translate(25 152)">
     <circle cx="5" cy="-4" r="5" fill="#e34c26"/>
-    <text x="16" y="0" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#c0caf5">HTML <tspan fill="#a9b1d6">9,5%</tspan></text>
+    <text x="16" y="0" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#c0caf5">HTML <tspan fill="#a9b1d6">11,6%</tspan></text>
   </g>
   <g transform="translate(175 152)">
     <circle cx="5" cy="-4" r="5" fill="#663399"/>
-    <text x="16" y="0" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#c0caf5">CSS <tspan fill="#a9b1d6">8,6%</tspan></text>
+    <text x="16" y="0" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#c0caf5">CSS <tspan fill="#a9b1d6">9,2%</tspan></text>
   </g>
   <g transform="translate(25 178)">
     <circle cx="5" cy="-4" r="5" fill="#00ADD8"/>
-    <text x="16" y="0" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#c0caf5">Go <tspan fill="#a9b1d6">7,0%</tspan></text>
+    <text x="16" y="0" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#c0caf5">Go <tspan fill="#a9b1d6">6,7%</tspan></text>
   </g>
 </svg>
